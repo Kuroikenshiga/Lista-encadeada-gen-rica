@@ -71,6 +71,7 @@ bool removeElement(int position) {
     struct Node* temp = aux->next;
     aux->next = aux->next->next;
     free(temp);
+    size--;
     return true;
 
 }
